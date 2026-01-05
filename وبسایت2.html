@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>وبسایت شخصی مهیار</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Vazirmatn', Tahoma, Arial;
+            direction:rtl;
+            background:#f3f6fb;
+            color:#222;
+        }
+        header{
+            background:linear-gradient(135deg,#667eea,#764ba2);
+            color:white;
+            padding:70px 20px;
+            text-align:center;
+        }
+        header h1{font-size:40px;margin-bottom:10px;}
+        nav{
+            background:white;
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+            position:sticky;
+            top:0;
+            z-index:10;
+        }
+        nav a{
+            color:#333;
+            padding:14px 20px;
+            text-decoration:none;
+            font-weight:500;
+        }
+        nav a:hover{color:#667eea;}
+        section{
+            padding:60px 20px;
+            max-width:1100px;
+            margin:auto;
+        }
+        h2{margin-bottom:20px;}
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:25px;
+        }
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+        .card:hover{transform:translateY(-5px);}
+        button{
+            background:#667eea;
+            color:white;
+            border:none;
+            padding:10px 22px;
+            border-radius:30px;
+            cursor:pointer;
+            font-family:'Vazirmatn';
+        }
+        button:hover{background:#764ba2;}
+        footer{
+            background:#1f2937;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>به وبسایت من خوش آمدید</h1>
+    <p>وبسایت شخصی | وبلاگ | آموزش</p>
+</header>
+
+<nav>
+    <a href="#home">خانه</a>
+    <a href="#about">درباره من</a>
+    <a href="#blog">وبلاگ</a>
+    <a href="#contact">تماس</a>
+</nav>
+
+<section id="home">
+    <h2>خانه</h2>
+    <p>
+        این یک وبسایت ساده و حرفه‌ای است که با HTML و CSS ساخته شده و می‌تواند به عنوان سایت شخصی یا آموزشی استفاده شود.
+    </p>
+</section>
+
+<section id="about">
+    <h2>درباره من</h2>
+    <p>
+        من مهیار هستم و به برنامه‌نویسی و ساخت وبسایت علاقه دارم. در این سایت مطالب آموزشی و تجربه‌هایم را منتشر می‌کنم.
+    </p>
+</section>
+
+<section id="blog">
+    <h2>آخرین مطالب وبلاگ</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>پست اول</h3>
+            <p>این اولین پست وبسایت من است.</p>
+            <button>ادامه مطلب</button>
+        </div>
+        <div class="card">
+            <h3>پست دوم</h3>
+            <p>در این پست درباره طراحی سایت صحبت می‌کنم.</p>
+            <button>ادامه مطلب</button>
+        </div>
+        <div class="card">
+            <h3>پست سوم</h3>
+            <p>آموزش HTML و CSS برای مبتدی‌ها.</p>
+            <button>ادامه مطلب</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>تماس با من</h2>
+    <p>برای ارتباط می‌توانید ایمیل بزنید:</p>
+    <p><b>email@example.com</b></p>
+</section>
+
+<footer>
+    <p>© 2026 | طراحی شده توسط مهیار</p>
+</footer>
+
+</body>
+</html>
